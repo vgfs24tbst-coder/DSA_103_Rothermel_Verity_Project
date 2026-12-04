@@ -6,7 +6,7 @@ Workflow for PCA analysis for pyhsical descriptors and structural traits of the 
 git clone https://github.com/vgfs24tbst-coder/DSA_103_Rothermel_Verity_Project
 
 ## Navigate into repository
-cd
+cd DSA_103_Rothermel_Verity_Project
 
 ## Create virtual environment
 conda create -n dsa_enviro python=3.11 -y
