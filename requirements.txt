@@ -1,0 +1,28 @@
+charset-normalizer @ file:///Users/ec2-user/croot/charset-normalizer_1793703920494/work
+cloudpickle @ file:///Users/ec2-user/croot/cloudpickle_1792173324764/work
+contourpy @ file:///opt/miniconda3/conda-bld/contourpy_1763643921048/work
+cycler @ file:///Users/ec2-user/croot/cycler_1766067937020/work
+fonttools @ file:///Users/ec2-user/croot/fonttools_1793265633540/work
+greenlet @ file:///Users/ec2-user/croot/greenlet_1774949560453/work
+joblib @ file:///Users/ec2-user/croot/joblib_1790766868374/work
+kiwisolver @ file:///Users/ec2-user/croot/kiwisolver_1794467784576/work
+matplotlib==3.11.2
+narwhals @ file:///Users/ec2-user/croot/narwhals_1783944059713/work
+numpy @ file:///Users/ec2-user/croot/numpy_and_numpy_base_1780345816396/work/dist/numpy-2.4.6-cp311-cp311-macosx_12_0_arm64.whl#sha256=439d0d1dc586cceb1c20fe2d77a945fa30fb728f2ecdd92c317d8c25c49c5463
+packaging==26.3
+pandas @ file:///Users/ec2-user/croot/pandas_1793815776385/work
+pillow @ file:///Users/ec2-user/croot/pillow_1792790158588/work
+pyparsing @ file:///Users/ec2-user/croot/pyparsing_1793198518346/work
+PyQt6==6.12.0
+PyQt6_sip @ file:///Users/ec2-user/croot/pyqt-split_1794313578467/work/pyqt_sip
+python-dateutil @ file:///Users/ec2-user/croot/python-dateutil_1794240147345/work
+reportlab @ file:///Users/ec2-user/croot/reportlab_1794226078572/work
+scikit-learn @ file:///Users/ec2-user/croot/scikit-learn_1792063894501/work
+scipy @ file:///Users/ec2-user/croot/scipy_1776277869911/work/dist/scipy-1.17.1-cp311-cp311-macosx_12_0_arm64.whl#sha256=9427a35c794747c79fd4a105a22fbfbd6e9a8a57e9f537a693d35719c381897d
+seaborn @ file:///Users/ec2-user/croot/seaborn_1792060023983/work
+sip @ file:///Users/ec2-user/croot/sip_1791447422919/work
+SQLAlchemy @ file:///Users/ec2-user/croot/sqlalchemy_1789393178374/work
+threadpoolctl @ file:///Users/ec2-user/croot/threadpoolctl_1793013017347/work
+tornado @ file:///Users/ec2-user/croot/tornado_1794902105853/work
+typing_extensions @ file:///Users/ec2-user/croot/typing_extensions_1784100998941/work
+tzdata @ file:///home/task_179371895666212/croot/python-tzdata_1793719013140/work
